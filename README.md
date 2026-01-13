@@ -35,7 +35,7 @@ pushtime-legal/
 
 プライバシーポリシーおよび利用規約に関するお問い合わせ：
 
-- Email: [あなたのメールアドレス]
+- Email: rimbo555@gmail.com
 
 ---
 
